@@ -1,0 +1,10 @@
+- [ ] Have 2 views (2 different pages)
+- [ ] Have 2 widgets in the same view refering to the same object model (bindings)
+- [ ] Have some css/styling
+- [ ] Propose a realistic architecture and app structure
+- [ ] Have a test suite covering widget
+- [ ] Have a test suite covering server interactions
+- [ ] Having mobile support
+- [ ] Having a small presentation about the fundamentals
+- [ ] Supports multiple languages
+- [ ] The app has a build system to run tests, minify js and css.
